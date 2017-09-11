@@ -1,5 +1,5 @@
-## Sobre
-### Este projeto
+# Sobre
+## Este projeto
 
 Este projeto está sendo desenvolvido como trabalho final para a disciplina de Projeto de Sistemas de Informação, ofertada no sexto período do curso de Sistemas de informação da Pontifícia Universidade Católica de Minas Gerais.
 
